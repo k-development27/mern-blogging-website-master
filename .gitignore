@@ -1,0 +1,60 @@
+# ==========================================
+# 1. DÉPENDANCES (Client & Server)
+# ==========================================
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+
+# ==========================================
+# 2. FICHIERS SENSIBLES & ENVIRONNEMENT
+# ==========================================
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+env.container
+**/env.container
+*.pem
+*.key
+*.cert
+
+# ==========================================
+# 3. BUILDS & FICHIERS GÉNÉRÉS
+# ==========================================
+build/
+**/build/
+dist/
+**/dist/
+out/
+**/out/
+.next/
+
+# ==========================================
+# 4. LOGS & CACHES
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+.cache/
+**/.cache/
+
+# ==========================================
+# 5. SYSTÈME & ÉDITEURS (Windows / Mac / VSCode)
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 6. TESTS & COUVERTURE
+# ==========================================
+coverage/
+**/coverage/
